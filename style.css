@@ -1,0 +1,22 @@
+body {
+    background-color: #f0f4ff;
+    color: #222;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+a {
+    color: darkblue; /* колір звичайного посилання */
+}
+
+a:visited {
+    color: purple; /* колір вже відвіданого посилання */
+} 
+
+a:hover {
+    color: red; /* колір при наведенні мишки */
+} 
+
+a:active {
+    color: orange; /* колір в момент кліку */
+}
